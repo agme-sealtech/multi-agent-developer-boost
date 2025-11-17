@@ -1,0 +1,11 @@
+# Claude API
+anthropic>=0.39.0
+
+# Trello API
+requests>=2.31.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# CLI utilities
+argparse>=1.4.0
